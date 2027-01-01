@@ -110,7 +110,8 @@ Checks executed for this copy:
 
 <img width="377" height="428" alt="image" src="https://github.com/user-attachments/assets/47e78ee8-12a4-4dff-91e0-a70d622f0241" />
 <img width="943" height="443" alt="image" src="https://github.com/user-attachments/assets/2b86ad5d-ef66-47ea-8b4e-ee7a5b3827af" />
-<img width="941" height="442" alt="image" src="https://github.com/user-attachments/assets/a52bbc1e-9236-4c4d-b01b-2159ce461bc5" />
+<img width="946" height="432" alt="image" src="https://github.com/user-attachments/assets/9f62b4ac-36b4-4280-baf7-c5c2c5f21093" />
+
 
 
 
