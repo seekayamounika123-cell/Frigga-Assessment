@@ -2,7 +2,8 @@
 
 Taskflow is a small task management app for keeping everyday work visible. It lets a single user record tasks, set status and priority, track due dates, and quickly find work that needs attention.
 
-[ADD SCREENSHOT HERE]
+<img width="947" height="452" alt="image" src="https://github.com/user-attachments/assets/b87d78c3-4fbc-4c84-a47a-c0109c4f2d43" />
+]
 
 ## Features and workflows
 
@@ -107,11 +108,9 @@ Checks executed for this copy:
 
 ## Screenshots and demo
 
-[ADD SCREENSHOT HERE]
+<img width="377" height="428" alt="image" src="https://github.com/user-attachments/assets/47e78ee8-12a4-4dff-91e0-a70d622f0241" />
 
-## AI development experience
 
-[FILL IN YOUR REAL VERIFIED AI TOOL ACTIVITIES]
 
 
 
