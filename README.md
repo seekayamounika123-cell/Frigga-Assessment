@@ -106,7 +106,7 @@ Checks executed for this copy:
 - No drag-and-drop ordering or collaboration features.
 - Priority sorting uses the fixed order High, Medium, Low.
 
-## Screenshots and demo
+## Screenshots 
 
 <img width="377" height="428" alt="image" src="https://github.com/user-attachments/assets/47e78ee8-12a4-4dff-91e0-a70d622f0241" />
 
